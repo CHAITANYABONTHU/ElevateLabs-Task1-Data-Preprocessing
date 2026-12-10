@@ -1,6 +1,5 @@
 # Task 1: Data Cleaning & Preprocessing (Titanic Dataset)
 
-**Elevate Labs — AI & ML Internship (Ministry of MSME, Govt. of India)**
 
 ## 📌 Objective
 The goal of this task is to clean, transform, and prepare raw real-world data (`Titanic-Dataset.csv`) so it is completely ready for Machine Learning models.
